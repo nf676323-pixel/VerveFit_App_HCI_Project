@@ -37,3 +37,20 @@ A **14-screen**, Material 3 **Flutter / Dart** mobile application showcasing **2
 12. `order_confirmation_screen.dart` — Order Confirmation & 30-day Fit Guarantee receipt
 13. `orders_screen.dart` — Order tracking progress & one-tap Free Size Exchange sheet
 14. `profile_settings_screen.dart` — User profile, shortcuts & Accessibility controls (`cm/in`, High Contrast, Larger Text 1.15×, Reduced Motion)
+# My Flutter App
+
+A Flutter application built using Dart.
+
+## Features
+- User-friendly interface
+- Responsive design
+
+## Technologies
+- Flutter
+- Dart
+
+## Getting Started
+
+1. Clone the repository
+2. Run flutter pub get
+3. Run flutter run
